@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORFX Academy | آکادمی فارکس</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="background-container">
+        <div class="grid-overlay"></div>
+        <div id="candlesticks"></div>
+    </div>
+
+    <!-- Ticker -->
+    <div class="ticker-container" id="ticker-container"></div>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="navigateTo('home')">
+                <div class="logo-icon">
+                    <i data-lucide="trending-up"></i>
+                </div>
+                <span>FORFX</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#" class="nav-link" onclick="navigateTo('home')" id="link-home">خانه</a>
+                <a href="#" class="nav-link" onclick="navigateTo('funding')" id="link-funding">دریافت سرمایه</a>
+                <a href="#" class="nav-link" onclick="navigateTo('academy')" id="link-academy">آکادمی</a>
+                <a href="#" class="nav-link" onclick="navigateTo('analysis')" id="link-analysis">تحلیل‌ها</a>
+                <a href="#" class="nav-link" onclick="navigateTo('news')" id="link-news">اخبار</a>
+                <a href="#" class="nav-link" onclick="navigateTo('calculator')" id="link-calculator">محاسبه‌گر پوزیشن</a>
+                <a href="#" class="nav-link" onclick="navigateTo('margin-calculator')" id="link-margin-calculator">محاسبه‌گر مارجین</a>
+                <a href="#" class="nav-link" onclick="navigateTo('quiz')" id="link-quiz">چالش</a>
+                <a href="#" class="nav-link" onclick="navigateTo('leaderboard')" id="link-leaderboard">برترین‌ها</a>
+                <a href="#" class="nav-link" onclick="navigateTo('profile')" id="link-profile">پروفایل</a>
+                <a href="#" class="nav-link" onclick="navigateTo('agent')" id="link-agent">پنل همکاران</a>
+            </div>
+
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <button onclick="toggleTheme()" class="btn-secondary" style="padding: 10px; border-radius: 12px;">
+                    <i data-lucide="sun" id="theme-icon"></i>
+                </button>
+                <button class="btn-secondary lg:hidden" onclick="toggleMobileMenu()" style="padding: 10px; border-radius: 12px;">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="app">
+        <!-- Views will be injected here -->
+    </main>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+        <div class="footer-content">
+            <div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 8px;">FORFX</h3>
+                <p style="color: #94a3b8; font-size: 0.875rem;">بر بازارها مسلط شوید، با انضباط.</p>
+            </div>
+            <div style="display: flex; justify-content: center; gap: 24px;">
+                <a href="https://t.me/forfx_channel" target="_blank" style="color: #94a3b8; text-decoration: none; display: flex; align-items: center; gap: 8px;">
+                    <i data-lucide="send" size="18"></i> کانال تلگرام
+                </a>
+                <a href="#" onclick="navigateTo('agent')" style="color: #94a3b8; text-decoration: none; display: flex; align-items: center; gap: 8px;">
+                    <i data-lucide="shield" size="18"></i> پنل همکاران
+                </a>
+            </div>
+            <div style="border-top: 1px solid #1e293b; padding-top: 24px; color: #64748b; font-size: 0.75rem;">
+                <p>&copy; 2026 آکادمی FORFX. تمامی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>

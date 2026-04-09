@@ -1,0 +1,15 @@
+{
+  "name": "forfx-academy",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "mkdir -p dist && cp index.html style.css script.js data.js dist/",
+    "preview": "npx serve dist"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
